@@ -1,0 +1,8 @@
+# robots.txt for Kasapro Documentation
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://github.com/sofyan-solutions/kasapro/sitemap.xml
+
